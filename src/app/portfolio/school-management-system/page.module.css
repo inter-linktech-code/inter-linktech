@@ -1,0 +1,379 @@
+.page{
+
+background:#050816;
+color:white;
+padding-bottom:80px;
+
+}
+
+
+
+.hero{
+
+max-width:1100px;
+margin:auto;
+padding:120px 20px 80px;
+text-align:center;
+
+}
+
+
+
+.icon{
+
+font-size:45px;
+color:#38bdf8;
+margin-bottom:20px;
+
+}
+
+
+
+.badge{
+
+display:inline-block;
+padding:10px 25px;
+border-radius:30px;
+background:rgba(56,189,248,.15);
+border:1px solid rgba(56,189,248,.4);
+
+}
+
+
+
+.hero h1{
+
+font-size:60px;
+line-height:1.1;
+margin:30px 0;
+
+}
+
+
+
+.hero p{
+
+max-width:850px;
+margin:auto;
+font-size:20px;
+line-height:1.8;
+color:#cbd5e1;
+
+}
+
+
+
+.buttons{
+
+margin-top:40px;
+
+}
+
+
+
+.buttons a{
+
+background:#2563eb;
+padding:15px 35px;
+border-radius:30px;
+color:white;
+text-decoration:none;
+
+}
+
+
+
+
+
+.section,
+.processSection,
+.tech{
+
+max-width:1200px;
+margin:auto;
+padding:80px 20px;
+
+}
+
+
+
+
+.section h2,
+.processSection h2,
+.tech h2{
+
+text-align:center;
+font-size:38px;
+margin-bottom:50px;
+
+}
+
+
+
+
+
+
+.cards{
+
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+
+}
+
+
+
+.card{
+
+background:rgba(255,255,255,.08);
+border:1px solid rgba(255,255,255,.15);
+backdrop-filter:blur(20px);
+
+padding:35px;
+
+border-radius:25px;
+
+}
+
+
+
+
+.card svg,
+.features svg{
+
+font-size:30px;
+color:#38bdf8;
+
+}
+
+
+
+
+.card p,
+.features p{
+
+color:#cbd5e1;
+line-height:1.7;
+
+}
+
+
+
+
+
+.features{
+
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+
+}
+
+
+
+.features div{
+
+background:#111827;
+padding:30px;
+border-radius:20px;
+
+}
+
+
+
+
+.process{
+
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:30px;
+
+}
+
+
+
+.process div{
+
+background:#111827;
+padding:30px;
+border-radius:20px;
+
+}
+
+
+
+
+
+.techGrid{
+
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:20px;
+
+}
+
+
+
+
+.techGrid span{
+
+background:#111827;
+padding:20px 35px;
+border-radius:20px;
+
+}
+
+
+
+
+
+.cta{
+
+max-width:1000px;
+margin:60px auto;
+
+padding:70px 30px;
+
+text-align:center;
+
+border-radius:35px;
+
+background:
+linear-gradient(
+135deg,
+#2563eb,
+#7c3aed
+);
+
+
+}
+
+
+
+.cta svg{
+
+font-size:40px;
+
+}
+
+
+
+
+.cta a{
+
+display:inline-block;
+
+margin-top:25px;
+
+background:white;
+
+color:#111827;
+
+padding:15px 35px;
+
+border-radius:30px;
+
+text-decoration:none;
+
+}
+
+
+
+
+
+@media(max-width:900px){
+
+
+.hero h1{
+
+font-size:40px;
+
+}
+
+
+
+.cards,
+.features,
+.process{
+
+grid-template-columns:1fr;
+
+}
+
+
+
+}
+
+/* CTA Rocket Icon */
+
+.cta > svg {
+
+width:35px;
+
+height:35px;
+
+color:white;
+
+margin-bottom:25px;
+
+}
+
+/* HERO ICON */
+
+.icon {
+
+width:70px;
+height:70px;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+margin:0 auto 25px;
+
+border-radius:22px;
+
+background:rgba(56,189,248,.15);
+
+color:#38bdf8;
+
+}
+
+
+.icon svg {
+
+width:28px;
+height:28px;
+
+}
+
+
+
+/* CARD ICONS */
+
+.card svg {
+
+width:25px;
+height:25px;
+
+color:#38bdf8;
+
+margin-bottom:20px;
+
+}
+
+
+
+/* CTA ICON */
+
+.cta > svg {
+
+width:35px;
+height:35px;
+
+color:white;
+
+margin-bottom:25px;
+
+}
