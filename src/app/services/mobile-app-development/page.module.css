@@ -1,0 +1,2387 @@
+/* =====================================================
+   MOBILE APP DEVELOPMENT SERVICE PAGE
+   PART 1
+===================================================== */
+
+
+.page{
+
+    background:var(--deep-space);
+
+    color:var(--titanium-white);
+
+    overflow:hidden;
+
+}
+
+
+
+
+
+/* ================= GLOBAL ================= */
+
+
+
+.container{
+
+    width:min(1200px,92%);
+
+    margin:auto;
+
+}
+
+
+
+.sectionHeading{
+
+    text-align:center;
+
+    margin-bottom:5rem;
+
+}
+
+
+
+.sectionHeading span{
+
+    display:inline-block;
+
+    padding:.6rem 1.2rem;
+
+    border-radius:50px;
+
+    background:
+
+    rgba(124,58,237,.12);
+
+    border:
+
+    1px solid rgba(124,58,237,.3);
+
+    color:
+
+    var(--signal-teal);
+
+    font-weight:700;
+
+    letter-spacing:1px;
+
+    margin-bottom:1.2rem;
+
+}
+
+
+
+.sectionHeading h2{
+
+    font-size:
+
+    clamp(2rem,4vw,3.5rem);
+
+    font-weight:900;
+
+    line-height:1.15;
+
+    margin-bottom:1.5rem;
+
+}
+
+
+
+.sectionHeading p{
+
+    max-width:760px;
+
+    margin:auto;
+
+    color:
+
+    var(--silver-gray);
+
+    line-height:1.9;
+
+    font-size:1.05rem;
+
+}
+
+
+
+
+
+/* ================= HERO ================= */
+
+
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    padding:8rem 0;
+
+    position:relative;
+
+    overflow:hidden;
+
+
+
+    background:
+
+
+    radial-gradient(
+
+    circle at top left,
+
+    rgba(124,58,237,.25),
+
+    transparent 45%
+
+    ),
+
+
+
+    radial-gradient(
+
+    circle at bottom right,
+
+    rgba(0,184,169,.2),
+
+    transparent 45%
+
+    ),
+
+
+
+    linear-gradient(
+
+    180deg,
+
+    var(--deep-space),
+
+    #050913
+
+    );
+
+}
+
+
+
+.overlay{
+
+    position:absolute;
+
+    inset:0;
+
+
+    background-image:
+
+
+    linear-gradient(
+
+    rgba(255,255,255,.025) 1px,
+
+    transparent 1px
+
+    ),
+
+
+
+    linear-gradient(
+
+    90deg,
+
+    rgba(255,255,255,.025) 1px,
+
+    transparent 1px
+
+    );
+
+
+    background-size:
+
+    60px 60px;
+
+
+    opacity:.35;
+
+}
+
+
+
+
+
+.hero .container{
+
+
+    position:relative;
+
+    z-index:2;
+
+
+    display:grid;
+
+
+    grid-template-columns:
+
+    1.2fr .8fr;
+
+
+    gap:4rem;
+
+
+    align-items:center;
+
+
+}
+
+
+
+
+
+.heroContent h1{
+
+
+    font-size:
+
+    clamp(3rem,6vw,5.2rem);
+
+
+    line-height:1.05;
+
+
+    font-weight:900;
+
+
+    margin:1rem 0 2rem;
+
+
+}
+
+
+
+
+
+.heroContent h1 span{
+
+
+    display:block;
+
+
+    color:
+
+    var(--quantum-purple);
+
+
+}
+
+
+
+
+
+.badge{
+
+
+    display:inline-flex;
+
+
+    padding:.8rem 1.5rem;
+
+
+    border-radius:50px;
+
+
+    background:
+
+    rgba(255,255,255,.05);
+
+
+    border:
+
+    1px solid rgba(255,255,255,.1);
+
+
+    font-weight:700;
+
+
+}
+
+
+
+
+
+.heroText{
+
+
+    color:
+
+    var(--silver-gray);
+
+
+    line-height:2;
+
+
+    font-size:1.08rem;
+
+
+    max-width:700px;
+
+
+    margin-bottom:1.5rem;
+
+
+}
+
+
+
+
+
+
+
+/* ================= BUTTONS ================= */
+
+
+
+.heroButtons{
+
+
+    display:flex;
+
+
+    gap:1rem;
+
+
+    flex-wrap:wrap;
+
+
+    margin-top:2rem;
+
+
+}
+
+
+
+
+
+.primaryBtn{
+
+
+    display:inline-flex;
+
+
+    justify-content:center;
+
+
+    align-items:center;
+
+
+    padding:1rem 2rem;
+
+
+    border-radius:12px;
+
+
+    text-decoration:none;
+
+
+    color:white;
+
+
+    font-weight:700;
+
+
+
+    background:
+
+
+    linear-gradient(
+
+    135deg,
+
+    var(--quantum-purple),
+
+    var(--signal-teal)
+
+    );
+
+
+    transition:.35s;
+
+
+}
+
+
+
+
+
+.primaryBtn:hover{
+
+
+    transform:translateY(-5px);
+
+
+    box-shadow:
+
+
+    0 20px 40px rgba(124,58,237,.35);
+
+
+}
+
+
+
+
+
+
+
+.secondaryBtn{
+
+
+    display:inline-flex;
+
+
+    justify-content:center;
+
+
+    align-items:center;
+
+
+    padding:1rem 2rem;
+
+
+    border-radius:12px;
+
+
+    text-decoration:none;
+
+
+    color:white;
+
+
+
+    background:
+
+
+    rgba(255,255,255,.05);
+
+
+
+    border:
+
+
+    1px solid rgba(255,255,255,.12);
+
+
+
+    transition:.35s;
+
+
+}
+
+
+
+
+
+.secondaryBtn:hover{
+
+
+    transform:translateY(-5px);
+
+
+    background:
+
+
+    rgba(255,255,255,.1);
+
+
+}
+
+/* ================= HERO CARD ================= */
+
+
+.heroCard{
+
+    padding:2.5rem;
+
+    border-radius:26px;
+
+    background:
+
+    rgba(255,255,255,.05);
+
+
+    border:
+
+    1px solid rgba(255,255,255,.08);
+
+
+    backdrop-filter:blur(18px);
+
+
+    box-shadow:
+
+    0 25px 60px rgba(0,0,0,.35);
+
+
+}
+
+
+
+.heroCard h3{
+
+    font-size:1.6rem;
+
+    margin-bottom:2rem;
+
+}
+
+
+
+.heroCard ul{
+
+    list-style:none;
+
+    padding:0;
+
+    display:grid;
+
+    gap:1.2rem;
+
+}
+
+
+
+.heroCard li{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:.8rem;
+
+    color:var(--silver-gray);
+
+}
+
+
+
+.heroCard svg{
+
+    color:var(--signal-teal);
+
+}
+
+
+
+
+
+
+
+/* ================= INTRODUCTION ================= */
+
+
+.introduction{
+
+    padding:8rem 0;
+
+}
+
+
+
+
+
+/* ================= SERVICES ================= */
+
+
+.services{
+
+    padding:8rem 0;
+
+}
+
+
+
+
+
+.grid{
+
+
+    display:grid;
+
+
+    grid-template-columns:
+
+
+    repeat(auto-fit,minmax(300px,1fr));
+
+
+    gap:2rem;
+
+
+}
+
+
+
+
+
+.card{
+
+
+    padding:2rem;
+
+
+    border-radius:22px;
+
+
+    background:
+
+
+    rgba(255,255,255,.05);
+
+
+
+    border:
+
+
+    1px solid rgba(255,255,255,.08);
+
+
+
+    transition:.35s;
+
+
+}
+
+
+
+
+
+.card:hover{
+
+
+    transform:translateY(-10px);
+
+
+    border-color:
+
+
+    rgba(124,58,237,.4);
+
+
+}
+
+
+
+
+
+
+
+.icon{
+
+
+    width:75px;
+
+
+    height:75px;
+
+
+    display:flex;
+
+
+    justify-content:center;
+
+
+    align-items:center;
+
+
+    border-radius:18px;
+
+
+    font-size:1.8rem;
+
+
+    margin-bottom:1.5rem;
+
+
+
+    background:
+
+
+    linear-gradient(
+
+    135deg,
+
+    var(--quantum-purple),
+
+    var(--signal-teal)
+
+    );
+
+
+}
+
+
+
+
+
+.card h3{
+
+
+    font-size:1.4rem;
+
+
+    margin-bottom:1rem;
+
+
+}
+
+
+
+
+
+.card p{
+
+
+    color:
+
+
+    var(--silver-gray);
+
+
+    line-height:1.8;
+
+
+}
+
+
+
+
+
+
+
+/* ================= WHY MOBILE ================= */
+
+
+
+.whyMobile{
+
+
+    padding:8rem 0;
+
+
+
+    background:
+
+
+    radial-gradient(
+
+    circle at left,
+
+    rgba(124,58,237,.15),
+
+    transparent 45%
+
+    );
+
+
+}
+
+
+
+
+
+
+
+/* ================= BENEFITS GRID ================= */
+
+
+
+.benefitsGrid{
+
+
+    display:grid;
+
+
+    grid-template-columns:
+
+
+    repeat(auto-fit,minmax(240px,1fr));
+
+
+    gap:1.2rem;
+
+
+    margin-bottom:4rem;
+
+
+}
+
+
+
+
+
+.benefitCard{
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    gap:1rem;
+
+
+    padding:1.4rem;
+
+
+    border-radius:16px;
+
+
+
+    background:
+
+
+    rgba(255,255,255,.04);
+
+
+
+    border:
+
+
+    1px solid rgba(255,255,255,.08);
+
+
+
+    transition:.3s;
+
+
+}
+
+
+
+
+
+.benefitCard:hover{
+
+
+    transform:translateY(-6px);
+
+
+    background:
+
+
+    rgba(255,255,255,.08);
+
+
+}
+
+
+
+
+
+.benefitCard span{
+
+
+    color:
+
+
+    var(--silver-gray);
+
+
+}
+
+
+
+
+
+.check{
+
+
+    color:
+
+
+    var(--signal-teal);
+
+
+    font-size:1.2rem;
+
+
+}
+
+
+
+
+
+
+
+
+/* ================= FEATURE CARDS ================= */
+
+
+
+.featureGrid{
+
+
+    display:grid;
+
+
+    grid-template-columns:
+
+
+    repeat(auto-fit,minmax(280px,1fr));
+
+
+    gap:2rem;
+
+
+}
+
+
+
+
+
+.featureCard{
+
+
+    padding:2.5rem;
+
+
+    border-radius:24px;
+
+
+    background:
+
+
+    linear-gradient(
+
+    145deg,
+
+    rgba(255,255,255,.07),
+
+    rgba(255,255,255,.02)
+
+    );
+
+
+
+    border:
+
+
+    1px solid rgba(255,255,255,.08);
+
+
+
+    transition:.35s;
+
+
+}
+
+
+
+
+
+.featureCard:hover{
+
+
+    transform:translateY(-8px);
+
+
+    border-color:
+
+
+    rgba(0,184,169,.35);
+
+
+}
+
+
+
+
+
+.featureCard svg{
+
+
+    color:
+
+
+    var(--signal-teal);
+
+
+    font-size:2rem;
+
+
+    margin-bottom:1.5rem;
+
+
+}
+
+
+
+
+
+.featureCard h3{
+
+
+    font-size:1.5rem;
+
+
+    margin-bottom:1rem;
+
+
+}
+
+
+
+
+
+.featureCard p{
+
+
+    color:
+
+
+    var(--silver-gray);
+
+
+    line-height:1.8;
+
+
+}
+
+/* ================= INDUSTRIES ================= */
+
+
+.industries{
+
+    padding:8rem 0;
+
+    background:#060b14;
+
+}
+
+
+
+.industryGrid{
+
+    display:grid;
+
+    grid-template-columns:
+
+    repeat(auto-fit,minmax(260px,1fr));
+
+    gap:2rem;
+
+}
+
+
+
+
+
+.industryCard{
+
+
+    padding:2rem;
+
+
+    border-radius:22px;
+
+
+    background:
+
+
+    rgba(255,255,255,.05);
+
+
+
+    border:
+
+
+    1px solid rgba(255,255,255,.08);
+
+
+
+    transition:.35s;
+
+
+}
+
+
+
+
+
+.industryCard:hover{
+
+
+    transform:translateY(-8px);
+
+
+    background:
+
+
+    rgba(255,255,255,.08);
+
+
+}
+
+
+
+
+
+.industryCard svg{
+
+
+    width:45px;
+
+
+    height:45px;
+
+
+    padding:.8rem;
+
+
+    border-radius:12px;
+
+
+
+    background:
+
+
+    linear-gradient(
+
+    135deg,
+
+    var(--quantum-purple),
+
+    var(--signal-teal)
+
+    );
+
+
+
+    margin-bottom:1.3rem;
+
+
+}
+
+
+
+
+
+.industryCard h3{
+
+
+    font-size:1.35rem;
+
+
+    margin-bottom:1rem;
+
+
+}
+
+
+
+
+
+.industryCard p{
+
+
+    color:
+
+
+    var(--silver-gray);
+
+
+
+    line-height:1.8;
+
+
+}
+
+
+
+
+
+
+
+
+/* ================= DEVELOPMENT PROCESS ================= */
+
+
+
+.process{
+
+
+    padding:8rem 0;
+
+
+}
+
+
+
+
+
+
+
+.timeline{
+
+
+    display:grid;
+
+
+    grid-template-columns:
+
+
+    repeat(auto-fit,minmax(280px,1fr));
+
+
+    gap:2rem;
+
+
+}
+
+
+
+
+
+
+
+.step{
+
+
+    padding:2rem;
+
+
+    border-radius:22px;
+
+
+    background:
+
+
+    rgba(255,255,255,.05);
+
+
+
+    border:
+
+
+    1px solid rgba(255,255,255,.08);
+
+
+
+    transition:.35s;
+
+
+}
+
+
+
+
+
+.step:hover{
+
+
+    transform:translateY(-8px);
+
+
+}
+
+
+
+
+
+
+
+.step span{
+
+
+    display:flex;
+
+
+    justify-content:center;
+
+
+    align-items:center;
+
+
+    width:55px;
+
+
+    height:55px;
+
+
+    border-radius:50%;
+
+
+
+    background:
+
+
+    linear-gradient(
+
+    135deg,
+
+    var(--quantum-purple),
+
+    var(--signal-teal)
+
+    );
+
+
+
+    font-weight:800;
+
+
+    margin-bottom:1.5rem;
+
+
+}
+
+
+
+
+
+
+
+.step h3{
+
+
+    font-size:1.4rem;
+
+
+    margin-bottom:1rem;
+
+
+}
+
+
+
+
+
+
+
+.step p{
+
+
+    color:
+
+
+    var(--silver-gray);
+
+
+
+    line-height:1.8;
+
+
+}
+
+
+
+
+
+
+
+
+/* ================= TECHNOLOGIES ================= */
+
+
+
+.technologies{
+
+
+    padding:8rem 0;
+
+
+
+    background:
+
+
+    radial-gradient(
+
+    circle at right,
+
+    rgba(0,184,169,.15),
+
+    transparent 45%
+
+    );
+
+
+}
+
+
+
+
+
+
+
+.techGrid{
+
+
+    display:grid;
+
+
+    grid-template-columns:
+
+
+    repeat(auto-fit,minmax(280px,1fr));
+
+
+    gap:2rem;
+
+
+}
+
+
+
+
+
+
+
+.techCard{
+
+
+    padding:2.2rem;
+
+
+    border-radius:22px;
+
+
+    background:
+
+
+    rgba(255,255,255,.05);
+
+
+
+    border:
+
+
+    1px solid rgba(255,255,255,.08);
+
+
+
+    transition:.35s;
+
+
+}
+
+
+
+
+
+
+
+.techCard:hover{
+
+
+    transform:translateY(-8px);
+
+
+    border-color:
+
+
+    rgba(124,58,237,.4);
+
+
+}
+
+
+
+
+
+
+
+.techCard svg{
+
+
+    font-size:2.2rem;
+
+
+    color:
+
+
+    var(--signal-teal);
+
+
+
+    margin-bottom:1.5rem;
+
+
+}
+
+
+
+
+
+
+
+.techCard h3{
+
+
+    font-size:1.45rem;
+
+
+    margin-bottom:1rem;
+
+
+}
+
+
+
+
+
+
+
+.techCard p{
+
+
+    color:
+
+
+    var(--silver-gray);
+
+
+
+    line-height:1.8;
+
+
+}
+
+/* ================= WHY CHOOSE US ================= */
+
+
+.whyChoose{
+
+    padding:8rem 0;
+
+    background:#060b14;
+
+}
+
+
+
+
+
+.chooseGrid{
+
+
+    display:grid;
+
+
+    grid-template-columns:
+
+
+    repeat(auto-fit,minmax(250px,1fr));
+
+
+    gap:2rem;
+
+
+}
+
+
+
+
+
+
+
+.chooseCard{
+
+
+    padding:2.2rem;
+
+
+    border-radius:22px;
+
+
+    background:
+
+
+    rgba(255,255,255,.05);
+
+
+
+    border:
+
+
+    1px solid rgba(255,255,255,.08);
+
+
+
+    transition:.35s;
+
+
+}
+
+
+
+
+
+
+
+.chooseCard:hover{
+
+
+    transform:translateY(-10px);
+
+
+    border-color:
+
+
+    rgba(0,184,169,.35);
+
+
+}
+
+
+
+
+
+
+
+.chooseCard svg{
+
+
+    font-size:2rem;
+
+
+    color:
+
+
+    var(--quantum-purple);
+
+
+
+    margin-bottom:1.5rem;
+
+
+}
+
+
+
+
+
+
+
+.chooseCard h3{
+
+
+    font-size:1.35rem;
+
+
+    margin-bottom:1rem;
+
+
+}
+
+
+
+
+
+
+
+.chooseCard p{
+
+
+    color:
+
+
+    var(--silver-gray);
+
+
+
+    line-height:1.8;
+
+
+}
+
+
+
+
+
+
+
+
+/* ================= CTA ================= */
+
+
+
+.cta{
+
+
+    padding:8rem 0;
+
+
+    text-align:center;
+
+
+
+    background:
+
+
+    radial-gradient(
+
+    circle,
+
+    rgba(124,58,237,.2),
+
+    transparent 55%
+
+    );
+
+
+}
+
+
+
+
+
+
+
+.cta h2{
+
+
+    font-size:
+
+
+    clamp(2.2rem,5vw,4rem);
+
+
+
+    line-height:1.2;
+
+
+    margin-bottom:1.5rem;
+
+
+}
+
+
+
+
+
+
+
+.cta p{
+
+
+    max-width:750px;
+
+
+    margin:
+
+
+    0 auto 2.5rem;
+
+
+
+    color:
+
+
+    var(--silver-gray);
+
+
+
+    line-height:1.9;
+
+
+}
+
+
+
+
+
+
+
+.ctaButtons{
+
+
+    display:flex;
+
+
+    justify-content:center;
+
+
+    gap:1rem;
+
+
+    flex-wrap:wrap;
+
+
+}
+
+
+
+
+
+
+
+
+/* ================= FAQ ================= */
+
+
+
+.faq{
+
+
+    padding:8rem 0;
+
+
+    background:#050913;
+
+
+}
+
+
+
+
+
+
+
+.faqGrid{
+
+
+    display:grid;
+
+
+    grid-template-columns:
+
+
+    repeat(auto-fit,minmax(300px,1fr));
+
+
+    gap:2rem;
+
+
+}
+
+
+
+
+
+
+
+.faqCard{
+
+
+    padding:2rem;
+
+
+    border-radius:22px;
+
+
+    background:
+
+
+    rgba(255,255,255,.05);
+
+
+
+    border:
+
+
+    1px solid rgba(255,255,255,.08);
+
+
+
+    transition:.35s;
+
+
+}
+
+
+
+
+
+
+
+.faqCard:hover{
+
+
+    transform:translateY(-6px);
+
+
+    border-color:
+
+
+    rgba(0,184,169,.35);
+
+
+}
+
+
+
+
+
+
+
+.faqCard h3{
+
+
+    font-size:1.25rem;
+
+
+    margin-bottom:1rem;
+
+
+}
+
+
+
+
+
+
+
+.faqCard p{
+
+
+    color:
+
+
+    var(--silver-gray);
+
+
+
+    line-height:1.8;
+
+
+}
+
+
+
+
+
+
+
+
+/* ================= RELATED SERVICES ================= */
+
+
+
+.relatedServices{
+
+
+    padding:8rem 0;
+
+
+}
+
+
+
+
+
+
+
+.relatedGrid{
+
+
+    display:grid;
+
+
+    grid-template-columns:
+
+
+    repeat(auto-fit,minmax(280px,1fr));
+
+
+    gap:2rem;
+
+
+}
+
+
+
+
+
+
+
+.relatedCard{
+
+
+    display:block;
+
+
+    padding:2rem;
+
+
+    border-radius:22px;
+
+
+    text-decoration:none;
+
+
+    color:white;
+
+
+
+    background:
+
+
+    rgba(255,255,255,.05);
+
+
+
+    border:
+
+
+    1px solid rgba(255,255,255,.08);
+
+
+
+    transition:.35s;
+
+
+}
+
+
+
+
+
+
+
+.relatedCard:hover{
+
+
+    transform:translateY(-8px);
+
+
+    background:
+
+
+    rgba(124,58,237,.15);
+
+
+}
+
+
+
+
+
+
+
+.relatedCard h3{
+
+
+    font-size:1.4rem;
+
+
+    margin-bottom:1rem;
+
+
+}
+
+
+
+
+
+
+
+.relatedCard p{
+
+
+    color:
+
+
+    var(--silver-gray);
+
+
+
+    line-height:1.8;
+
+
+}
+
+
+
+
+
+
+
+
+/* ================= ANIMATION ================= */
+
+
+
+.heroContent,
+
+.heroCard,
+
+.card,
+
+.featureCard,
+
+.industryCard,
+
+.step,
+
+.techCard,
+
+.chooseCard,
+
+.faqCard,
+
+.relatedCard{
+
+
+    animation:
+
+
+    fadeUp .8s ease both;
+
+
+}
+
+
+
+
+
+
+
+@keyframes fadeUp{
+
+
+    from{
+
+
+        opacity:0;
+
+
+        transform:translateY(30px);
+
+
+    }
+
+
+
+    to{
+
+
+        opacity:1;
+
+
+        transform:translateY(0);
+
+
+    }
+
+
+}
+
+
+
+
+
+
+
+
+/* ================= RESPONSIVE ================= */
+
+
+
+@media(max-width:1024px){
+
+
+.hero .container{
+
+
+    grid-template-columns:1fr;
+
+
+    text-align:center;
+
+
+}
+
+
+
+.heroText{
+
+
+    margin-left:auto;
+
+
+    margin-right:auto;
+
+
+}
+
+
+
+.heroButtons{
+
+
+    justify-content:center;
+
+
+}
+
+
+
+.heroCard{
+
+
+    max-width:550px;
+
+
+    margin:auto;
+
+
+}
+
+
+
+}
+
+
+
+
+
+
+
+@media(max-width:768px){
+
+
+.hero{
+
+
+    min-height:auto;
+
+
+    padding:6rem 0;
+
+
+}
+
+
+
+.heroContent h1{
+
+
+    font-size:2.8rem;
+
+
+}
+
+
+
+.sectionHeading h2{
+
+
+    font-size:2rem;
+
+
+}
+
+
+
+.primaryBtn,
+
+.secondaryBtn{
+
+
+    width:100%;
+
+
+}
+
+
+
+.heroButtons{
+
+
+    flex-direction:column;
+
+
+}
+
+
+
+.card,
+
+.featureCard,
+
+.industryCard,
+
+.step,
+
+.techCard,
+
+.chooseCard,
+
+.faqCard,
+
+.relatedCard{
+
+
+    padding:1.5rem;
+
+
+}
+
+
+
+.cta h2{
+
+
+    font-size:2.2rem;
+
+
+}
+
+
+
+}
+
+
+
+
+
+
+
+@media(max-width:480px){
+
+
+.container{
+
+
+    width:94%;
+
+
+}
+
+
+
+.heroContent h1{
+
+
+    font-size:2.3rem;
+
+
+}
+
+
+
+.heroText{
+
+
+    font-size:1rem;
+
+
+}
+
+
+
+.sectionHeading p{
+
+
+    font-size:.95rem;
+
+
+}
+
+
+
+}
