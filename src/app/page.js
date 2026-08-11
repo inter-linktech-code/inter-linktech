@@ -1,6 +1,7 @@
 import styles from "./page.module.css";
 import Link from "next/link";
 import TechGlobe from "@/components/3D/TechGlobe";
+
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 
 import {
@@ -15,731 +16,840 @@ import {
   faMobileScreenButton,
   faDatabase,
   faRobot,
-  faArrowTrendUp
+  faArrowTrendUp,
 } from "@fortawesome/free-solid-svg-icons";
 
 export const metadata = {
-
   title:
-    "Inter-Link Tech | Website Design Company Uganda | Software Development",
-  description:
-    "Inter-Link Tech builds modern websites, custom software systems, mobile applications, SEO solutions and digital experiences for businesses across Uganda and East Africa."
+    "Website Design & Software Development Company Uganda | Inter-Link Tech",
 
+  description:
+    "Inter-Link Tech is a technology company in Kampala, Uganda providing website design, software development, AI automation, cybersecurity, ERP and management systems, mobile apps, SEO, digital marketing, cloud solutions and IT services across Uganda and East Africa.",
+
+  keywords: [
+    "website design company Uganda",
+    "website design company Kampala",
+    "web development Uganda",
+    "software development company Uganda",
+    "software development Kampala",
+    "AI automation Uganda",
+    "AI engineering Uganda",
+    "cyber security company Uganda",
+    "cybersecurity Kampala",
+    "ERP systems Uganda",
+    "management systems Uganda",
+    "mobile app development Uganda",
+    "SEO company Uganda",
+    "SEO services Kampala",
+    "digital marketing Uganda",
+    "ecommerce development Uganda",
+    "graphic design Uganda",
+    "IT consulting Uganda",
+    "cloud solutions Uganda",
+    "API development Uganda",
+    "UI UX design Uganda",
+    "technology company Uganda",
+    "IT services Kampala",
+  ],
+
+  alternates: {
+    canonical: "https://inter-linktech.com/",
+  },
+
+  openGraph: {
+    title:
+      "Website Design & Software Development Company Uganda | Inter-Link Tech",
+
+    description:
+      "Website design, software development, AI automation, cybersecurity, ERP systems, mobile apps, SEO, digital marketing and IT solutions in Uganda.",
+
+    url: "https://inter-linktech.com/",
+
+    siteName: "Inter-Link Tech",
+
+    type: "website",
+
+    locale: "en_UG",
+
+    images: [
+      {
+        url: "/images/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Inter-Link Tech - Technology Solutions Uganda",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+
+    title:
+      "Website Design & Software Development Company Uganda | Inter-Link Tech",
+
+    description:
+      "Professional website design, software development, AI, cybersecurity, ERP, SEO and IT solutions in Uganda.",
+
+    images: ["/images/og-image.jpg"],
+  },
 };
 
 export default function Home() {
-return (
-<main className={styles.home}>
-
-{/* ================= HERO ================= */}
-
-<section className={styles.hero}>
-<div className={styles.globeBackground}>
-<TechGlobe />
-</div>
-
-<div className={styles.glow}></div>
-<div className={styles.content}>
-<p className={styles.badge}>
-Technology Solutions For Businesses
-</p>
-
-<h1 className={styles.title}>
-Building Digital Experiences
-<br/>
-
-<span>
-That Power The Future
-</span>
-</h1>
-
-<p className={styles.description}>
-
-Inter-Link Tech is a leading technology company
-in Kampala, Uganda providing professional
-website design, software development,
-mobile applications, AI automation,
-SEO services and digital transformation
-solutions for businesses across East Africa.
-</p>
-
-<div className={styles.buttons}>
-<Link
-href="/contact"
-className={styles.primary}
->
-Start Your Project
-</Link>
-
-<Link
-href="/portfolio"
-className={styles.secondary}
->
-View Our Work
-</Link>
-</div>
-</div>
-</section>
-
-{/* ================= WHAT WE DO ================= */}
-
-<section className={styles.section}>
-<p className={styles.badge}>
-What We Do
-</p>
-
-<h2>
-Technology Solutions Built For Growth
-</h2>
-
-<p className={styles.centerText}>
-We design and build modern digital products that
-help businesses improve efficiency,
-increase revenue and accelerate growth.
-</p>
-
-<div className={styles.cards}>
-{/* WEBSITE */}
-<div className={styles.card}>
-<div className={styles.cardIcon}>
-<FontAwesomeIcon icon={faGlobe}/>
-</div>
-<h3>
-Website Design & Development
-</h3>
-
-<p>
-Modern, responsive and SEO-friendly websites
-built to attract customers, generate leads
-and establish a strong online presence.
-</p>
-</div>
-
-{/* ECOMMERCE */}
-
-<div className={styles.card}>
-<div className={styles.cardIcon}>
-<FontAwesomeIcon icon={faShoppingCart}/>
-</div>
-
-<h3>
-E-Commerce Solutions
-</h3>
-
-<p>
-Professional online stores with secure
-payments, inventory management and
-excellent customer experiences.
-</p>
-</div>
-
-{/* BRANDING */}
-
-<div className={styles.card}>
-<div className={styles.cardIcon}>
-<FontAwesomeIcon icon={faPalette}/>
-</div>
-
-<h3>
-Branding & Graphics Design
-</h3>
-
-<p>
-Creative branding, logos, company profiles,
-marketing materials and visual identities
-that build customer trust.
-</p>
-</div>
-
-{/* SOFTWARE */}
-
-<div className={styles.card}>
-<div className={styles.cardIcon}>
-<FontAwesomeIcon icon={faLaptopCode}/>
-</div>
-
-<h3>
-Custom Software Systems
-</h3>
-
-<p>
-Business management systems,
-ERP platforms, school systems,
-hospital software and automation solutions.
-</p>
-
-</div>
-</div>
-</section>
-
-{/* ================= SELECTED WORK ================= */}
-
-<section className={styles.section}>
-<p className={styles.badge}>
-Selected Work
-</p>
-
-<h2>
-Solutions That Deliver Results
-</h2>
-
-<p className={styles.centerText}>
-Every project we build focuses on improving
-performance, productivity and business growth.
-</p>
-
-<div className={styles.cards}>
-
-{/* CORPORATE WEBSITE */}
-
-<div className={styles.card}>
-<div className={styles.projectIcon}>
-<FontAwesomeIcon icon={faBuilding}/>
-</div>
-
-<span className={styles.projectCategory}>
-Corporate Website
-</span>
-
-<h3>
-Business & Corporate Website
-</h3>
-
-<p>
-Premium corporate websites designed
-to generate leads, increase credibility
-and improve online visibility.
-</p>
-
-<div className={styles.metrics}>
-<span>
-<FontAwesomeIcon icon={faArrowTrendUp}/>
-SEO
-</span>
-
-<span>
-<FontAwesomeIcon icon={faArrowTrendUp}/>
-Leads
-</span>
-
-<span>
-<FontAwesomeIcon icon={faArrowTrendUp}/>
-Growth
-</span>
-
-</div>
-
-<Link
-href="/portfolio/corporate-websites"
-className={styles.learnMore}
->
-View Details →
-</Link>
-
-</div>
-
-{/* ECOMMERCE */}
+  return (
+    <main className={styles.home}>
 
-<div className={styles.card}>
-<div className={styles.projectIcon}>
-<FontAwesomeIcon icon={faStore}/>
-</div>
+      {/* HERO */}
 
-<span className={styles.projectCategory}>
-E-Commerce
-</span>
+      <section className={styles.hero}>
+        <div className={styles.globeBackground}>
+          <TechGlobe />
+        </div>
 
-<h3>
-Online Store Platform
-</h3>
+        <div className={styles.glow}></div>
 
-<p>
-Mobile-first e-commerce platforms
-built for product sales, payments
-and customer engagement.
-</p>
+        <div className={styles.content}>
 
-<div className={styles.metrics}>
-<span>
-<FontAwesomeIcon icon={faArrowTrendUp}/>
-Sales
-</span>
+          <p className={styles.badge}>
+            Technology Solutions For Businesses
+          </p>
 
-<span>
-<FontAwesomeIcon icon={faArrowTrendUp}/>
-Growth
-</span>
+          <h1 className={styles.title}>
+            Website Design, Software Development
+            <br />
+            <span>
+              & AI Solutions in Uganda
+            </span>
+          </h1>
+
+          <p className={styles.description}>
+            Inter-Link Tech is a technology company in Kampala, Uganda
+            delivering professional website design, custom software
+            development, AI automation, cybersecurity, ERP and management
+            systems, mobile applications, SEO and digital transformation
+            solutions for businesses across Uganda and East Africa.
+          </p>
 
-<span>
-<FontAwesomeIcon icon={faArrowTrendUp}/>
-ROI
-</span>
+          <div className={styles.buttons}>
 
-</div>
+            <Link
+              href="/contact"
+              className={styles.primary}
+            >
+              Start Your Project
+            </Link>
+
+            <Link
+              href="/services"
+              className={styles.secondary}
+            >
+              Explore Our Services
+            </Link>
+
+          </div>
+
+        </div>
+      </section>
 
-<Link
-href="/portfolio/ecommerce-platform"
-className={styles.learnMore}
->
-View Details →
-</Link>
 
-</div>
+      {/* WHAT WE DO */}
 
-{/* SCHOOL SYSTEM */}
+      <section className={styles.section}>
 
-<div className={styles.card}>
-<div className={styles.projectIcon}>
-<FontAwesomeIcon icon={faGraduationCap}/>
-</div>
+        <p className={styles.badge}>
+          What We Do
+        </p>
+
+        <h2>
+          Technology Solutions Built For Growth
+        </h2>
+
+        <p className={styles.centerText}>
+          We design, develop and deploy modern digital products that
+          help businesses improve efficiency, increase revenue,
+          automate operations and accelerate growth.
+        </p>
+
+
+        <div className={styles.cards}>
+
+          {/* WEBSITE DESIGN */}
+
+          <Link
+            href="/services/website-design"
+            className={styles.card}
+          >
+            <div className={styles.cardIcon}>
+              <FontAwesomeIcon icon={faGlobe} />
+            </div>
+
+            <h3>
+              Website Design & Development
+            </h3>
+
+            <p>
+              Modern, responsive and SEO-friendly websites built to
+              attract customers, generate leads and establish a strong
+              online presence.
+            </p>
 
-<span className={styles.projectCategory}>
-Education Systems
-</span>
+            <span className={styles.learnMore}>
+              Explore Website Design →
+            </span>
+          </Link>
 
-<h3>
-School Management System
-</h3>
 
-<p>
+          {/* ECOMMERCE */}
 
-Complete digital platform managing
-students, fees, admissions,
-examinations and communication.
-</p>
+          <Link
+            href="/services/ecommerce"
+            className={styles.card}
+          >
+            <div className={styles.cardIcon}>
+              <FontAwesomeIcon icon={faShoppingCart} />
+            </div>
 
-<div className={styles.metrics}>
-<span>
-<FontAwesomeIcon icon={faArrowTrendUp}/>
-Efficiency
+            <h3>
+              E-Commerce Solutions
+            </h3>
 
-</span>
+            <p>
+              Professional online stores with secure payments,
+              inventory management and exceptional customer
+              shopping experiences.
+            </p>
 
-<span>
-<FontAwesomeIcon icon={faArrowTrendUp}/>
-Automation
-</span>
+            <span className={styles.learnMore}>
+              Explore E-Commerce →
+            </span>
+          </Link>
 
-<span>
-<FontAwesomeIcon icon={faArrowTrendUp}/>
-Accuracy
-</span>
-</div>
 
-<Link
-href="/portfolio/school-management-system"
-className={styles.learnMore}
->
+          {/* GRAPHICS DESIGN */}
 
-View Details →
+          <Link
+            href="/services/graphics-design"
+            className={styles.card}
+          >
+            <div className={styles.cardIcon}>
+              <FontAwesomeIcon icon={faPalette} />
+            </div>
 
-</Link>
+            <h3>
+              Branding & Graphic Design
+            </h3>
 
+            <p>
+              Creative branding, logos, company profiles, marketing
+              materials and visual identities that build customer trust.
+            </p>
 
+            <span className={styles.learnMore}>
+              Explore Graphic Design →
+            </span>
+          </Link>
 
 
+          {/* SOFTWARE DEVELOPMENT */}
 
-</div>
+          <Link
+            href="/services/software-development"
+            className={styles.card}
+          >
+            <div className={styles.cardIcon}>
+              <FontAwesomeIcon icon={faLaptopCode} />
+            </div>
 
+            <h3>
+              Custom Software Development
+            </h3>
 
+            <p>
+              Business management systems, enterprise software,
+              automation platforms and custom applications built
+              around your organization.
+            </p>
 
+            <span className={styles.learnMore}>
+              Explore Software Development →
+            </span>
+          </Link>
 
+        </div>
 
 
+        <div className={styles.portfolioButton}>
+          <Link
+            href="/services"
+            className={styles.primary}
+          >
+            View All Services
+          </Link>
+        </div>
 
+      </section>
 
 
-{/* HOSPITAL */}
+      {/* ADDITIONAL SERVICES */}
 
+      <section className={styles.section}>
 
+        <p className={styles.badge}>
+          Our Expertise
+        </p>
 
-<div className={styles.card}>
+        <h2>
+          Complete Digital & IT Services
+        </h2>
 
+        <p className={styles.centerText}>
+          From artificial intelligence and cybersecurity to cloud
+          infrastructure, mobile applications and search engine
+          optimization, we provide the technology your organization
+          needs to compete and grow.
+        </p>
 
-<div className={styles.projectIcon}>
+
+        <div className={styles.cards}>
 
-<FontAwesomeIcon icon={faHospital}/>
+          {/* AI AUTOMATION */}
 
-</div>
+          <Link
+            href="/services/ai-automation"
+            className={styles.card}
+          >
+            <div className={styles.cardIcon}>
+              <FontAwesomeIcon icon={faRobot} />
+            </div>
+
+            <h3>
+              AI Automation
+            </h3>
 
+            <p>
+              AI-powered automation, intelligent systems, business
+              process automation and data-driven solutions.
+            </p>
 
+            <span className={styles.learnMore}>
+              Explore AI Automation →
+            </span>
+          </Link>
 
 
+          {/* CYBER SECURITY */}
 
-<span className={styles.projectCategory}>
+          <Link
+            href="/services/cyber-security"
+            className={styles.card}
+          >
+            <div className={styles.cardIcon}>
+              <FontAwesomeIcon icon={faDatabase} />
+            </div>
 
-Healthcare Systems
+            <h3>
+              Cyber Security
+            </h3>
 
-</span>
+            <p>
+              Security-focused technology solutions designed to
+              protect systems, applications, data and organizations.
+            </p>
 
+            <span className={styles.learnMore}>
+              Explore Cyber Security →
+            </span>
+          </Link>
 
 
+          {/* MOBILE */}
 
+          <Link
+            href="/services/mobile-app-development"
+            className={styles.card}
+          >
+            <div className={styles.cardIcon}>
+              <FontAwesomeIcon icon={faMobileScreenButton} />
+            </div>
 
-<h3>
+            <h3>
+              Mobile App Development
+            </h3>
 
-Hospital Management System
+            <p>
+              Modern mobile applications that connect businesses
+              with customers and employees across devices.
+            </p>
 
-</h3>
+            <span className={styles.learnMore}>
+              Explore Mobile Apps →
+            </span>
+          </Link>
 
 
+          {/* SEO */}
 
+          <Link
+            href="/services/seo"
+            className={styles.card}
+          >
+            <div className={styles.cardIcon}>
+              <FontAwesomeIcon icon={faArrowTrendUp} />
+            </div>
 
+            <h3>
+              SEO & Search Optimization
+            </h3>
 
+            <p>
+              Search engine optimization strategies designed to
+              improve visibility, organic traffic and business leads.
+            </p>
 
-<p>
+            <span className={styles.learnMore}>
+              Explore SEO Services →
+            </span>
+          </Link>
 
-Secure healthcare solutions managing
-patients, appointments, billing
-and hospital operations.
+        </div>
 
-</p>
 
+        <div className={styles.portfolioButton}>
+          <Link
+            href="/services"
+            className={styles.primary}
+          >
+            Explore All IT Services
+          </Link>
+        </div>
 
+      </section>
 
 
+      {/* SELECTED WORK */}
 
+      <section className={styles.section}>
 
-<div className={styles.metrics}>
+        <p className={styles.badge}>
+          Selected Work
+        </p>
 
+        <h2>
+          Solutions That Deliver Results
+        </h2>
 
-<span>
+        <p className={styles.centerText}>
+          Every project we build focuses on improving performance,
+          productivity, security and business growth.
+        </p>
 
-<FontAwesomeIcon icon={faArrowTrendUp}/>
-Speed
 
-</span>
+        <div className={styles.cards}>
 
+          {/* CORPORATE WEBSITE */}
 
+          <div className={styles.card}>
 
+            <div className={styles.projectIcon}>
+              <FontAwesomeIcon icon={faBuilding} />
+            </div>
 
-<span>
+            <span className={styles.projectCategory}>
+              Corporate Website
+            </span>
 
-<FontAwesomeIcon icon={faArrowTrendUp}/>
-Security
+            <h3>
+              Business & Corporate Website
+            </h3>
 
-</span>
+            <p>
+              Premium corporate websites designed to generate leads,
+              increase credibility and improve online visibility.
+            </p>
 
+            <div className={styles.metrics}>
 
+              <span>
+                <FontAwesomeIcon icon={faArrowTrendUp} />
+                SEO
+              </span>
 
+              <span>
+                <FontAwesomeIcon icon={faArrowTrendUp} />
+                Leads
+              </span>
 
-<span>
+              <span>
+                <FontAwesomeIcon icon={faArrowTrendUp} />
+                Growth
+              </span>
 
-<FontAwesomeIcon icon={faArrowTrendUp}/>
-Care
+            </div>
 
-</span>
+            <Link
+              href="/portfolio/corporate-websites"
+              className={styles.learnMore}
+            >
+              View Details →
+            </Link>
 
+          </div>
 
 
-</div>
+          {/* ECOMMERCE */}
 
+          <div className={styles.card}>
 
+            <div className={styles.projectIcon}>
+              <FontAwesomeIcon icon={faStore} />
+            </div>
 
+            <span className={styles.projectCategory}>
+              E-Commerce
+            </span>
 
+            <h3>
+              Online Store Platform
+            </h3>
 
+            <p>
+              Mobile-first e-commerce platforms built for product
+              sales, payments and customer engagement.
+            </p>
 
+            <div className={styles.metrics}>
 
-<Link
-href="/portfolio/hospital-management-system"
-className={styles.learnMore}
->
+              <span>
+                <FontAwesomeIcon icon={faArrowTrendUp} />
+                Sales
+              </span>
 
-View Details →
+              <span>
+                <FontAwesomeIcon icon={faArrowTrendUp} />
+                Growth
+              </span>
 
-</Link>
+              <span>
+                <FontAwesomeIcon icon={faArrowTrendUp} />
+                ROI
+              </span>
 
+            </div>
 
+            <Link
+              href="/portfolio/ecommerce-platform"
+              className={styles.learnMore}
+            >
+              View Details →
+            </Link>
 
+          </div>
 
 
-</div>
+          {/* SCHOOL */}
 
+          <div className={styles.card}>
 
+            <div className={styles.projectIcon}>
+              <FontAwesomeIcon icon={faGraduationCap} />
+            </div>
 
+            <span className={styles.projectCategory}>
+              Education Systems
+            </span>
 
+            <h3>
+              School Management System
+            </h3>
 
+            <p>
+              Complete digital platform managing students, fees,
+              admissions, examinations and communication.
+            </p>
 
+            <div className={styles.metrics}>
 
+              <span>
+                <FontAwesomeIcon icon={faArrowTrendUp} />
+                Efficiency
+              </span>
 
+              <span>
+                <FontAwesomeIcon icon={faArrowTrendUp} />
+                Automation
+              </span>
 
-{/* MOBILE APPLICATIONS */}
+              <span>
+                <FontAwesomeIcon icon={faArrowTrendUp} />
+                Accuracy
+              </span>
 
+            </div>
 
+            <Link
+              href="/portfolio/school-management-system"
+              className={styles.learnMore}
+            >
+              View Details →
+            </Link>
 
+          </div>
 
-<div className={styles.card}>
 
+          {/* HOSPITAL */}
 
-<div className={styles.projectIcon}>
+          <div className={styles.card}>
 
-<FontAwesomeIcon icon={faMobileScreenButton}/>
+            <div className={styles.projectIcon}>
+              <FontAwesomeIcon icon={faHospital} />
+            </div>
 
-</div>
+            <span className={styles.projectCategory}>
+              Healthcare Systems
+            </span>
 
+            <h3>
+              Hospital Management System
+            </h3>
 
+            <p>
+              Secure healthcare solutions managing patients,
+              appointments, billing and hospital operations.
+            </p>
 
+            <div className={styles.metrics}>
 
+              <span>
+                <FontAwesomeIcon icon={faArrowTrendUp} />
+                Speed
+              </span>
 
-<span className={styles.projectCategory}>
+              <span>
+                <FontAwesomeIcon icon={faArrowTrendUp} />
+                Security
+              </span>
 
-Mobile Development
+              <span>
+                <FontAwesomeIcon icon={faArrowTrendUp} />
+                Care
+              </span>
 
-</span>
+            </div>
 
+            <Link
+              href="/portfolio/hospital-management-system"
+              className={styles.learnMore}
+            >
+              View Details →
+            </Link>
 
+          </div>
 
 
+          {/* MOBILE APPLICATION */}
 
-<h3>
+          <div className={styles.card}>
 
-Business Mobile Applications
+            <div className={styles.projectIcon}>
+              <FontAwesomeIcon icon={faMobileScreenButton} />
+            </div>
 
-</h3>
+            <span className={styles.projectCategory}>
+              Mobile Development
+            </span>
 
+            <h3>
+              Business Mobile Applications
+            </h3>
 
+            <p>
+              Android and mobile applications connecting businesses
+              with customers anytime and anywhere.
+            </p>
 
+            <div className={styles.metrics}>
 
+              <span>
+                <FontAwesomeIcon icon={faArrowTrendUp} />
+                Engagement
+              </span>
 
+              <span>
+                <FontAwesomeIcon icon={faArrowTrendUp} />
+                Access
+              </span>
 
-<p>
+              <span>
+                <FontAwesomeIcon icon={faArrowTrendUp} />
+                Retention
+              </span>
 
-Android and mobile applications
-connecting businesses with customers
-anytime and anywhere.
+            </div>
 
-</p>
+            <Link
+              href="/portfolio/mobile-application"
+              className={styles.learnMore}
+            >
+              View Details →
+            </Link>
 
+          </div>
 
 
+          {/* ERP */}
 
+          <div className={styles.card}>
 
+            <div className={styles.projectIcon}>
+              <FontAwesomeIcon icon={faDatabase} />
+            </div>
 
+            <span className={styles.projectCategory}>
+              Enterprise Systems
+            </span>
 
-<div className={styles.metrics}>
+            <h3>
+              ERP Management Systems
+            </h3>
 
+            <p>
+              Enterprise software for finance, inventory, HR and
+              complete business management.
+            </p>
 
-<span>
+            <div className={styles.metrics}>
 
-<FontAwesomeIcon icon={faArrowTrendUp}/>
-Engagement
+              <span>
+                <FontAwesomeIcon icon={faArrowTrendUp} />
+                Productivity
+              </span>
 
-</span>
-<span>
+              <span>
+                <FontAwesomeIcon icon={faArrowTrendUp} />
+                Control
+              </span>
 
-<FontAwesomeIcon icon={faArrowTrendUp}/>
-Access
+              <span>
+                <FontAwesomeIcon icon={faArrowTrendUp} />
+                Insights
+              </span>
 
-</span>
-<span>
+            </div>
 
-<FontAwesomeIcon icon={faArrowTrendUp}/>
-Retention
+            <Link
+              href="/portfolio/erp-management-systems"
+              className={styles.learnMore}
+            >
+              View Details →
+            </Link>
 
-</span>
-</div>
+          </div>
 
-<Link
-href="/portfolio/mobile-applications"
-className={styles.learnMore}
->
 
-View Details →
+          {/* FRAUD DETECTION */}
 
-</Link>
+          <div className={styles.card}>
 
-</div>
+            <div className={styles.projectIcon}>
+              <FontAwesomeIcon icon={faRobot} />
+            </div>
 
-{/* ERP */}
+            <span className={styles.projectCategory}>
+              AI & Cyber Security
+            </span>
 
-<div className={styles.card}>
+            <h3>
+              Fraud Detection System
+            </h3>
 
+            <p>
+              Artificial intelligence powered fraud detection and
+              cybersecurity monitoring for organizations.
+            </p>
 
-<div className={styles.projectIcon}>
+            <div className={styles.metrics}>
 
-<FontAwesomeIcon icon={faDatabase}/>
+              <span>
+                <FontAwesomeIcon icon={faArrowTrendUp} />
+                Security
+              </span>
 
-</div>
-<span className={styles.projectCategory}>
+              <span>
+                <FontAwesomeIcon icon={faArrowTrendUp} />
+                Risk Reduction
+              </span>
 
-Enterprise Systems
+              <span>
+                <FontAwesomeIcon icon={faArrowTrendUp} />
+                Monitoring
+              </span>
 
-</span>
-<h3>
+            </div>
 
-ERP Management Systems
+            <Link
+              href="/portfolio/fraud-detection-systems"
+              className={styles.learnMore}
+            >
+              View Details →
+            </Link>
 
-</h3>
-<p>
+          </div>
 
-Enterprise software for finance,
-inventory, HR and complete business
-management.
+        </div>
 
-</p>
-<div className={styles.metrics}>
 
+        <div className={styles.portfolioButton}>
 
-<span>
+          <Link
+            href="/portfolio"
+            className={styles.primary}
+          >
+            View Full Portfolio
+          </Link>
 
-<FontAwesomeIcon icon={faArrowTrendUp}/>
-Productivity
+        </div>
 
-</span>
-<span>
+      </section>
 
-<FontAwesomeIcon icon={faArrowTrendUp}/>
-Control
 
-</span>
+      {/* FINAL CTA */}
 
-<span>
+      <section className={styles.cta}>
 
-<FontAwesomeIcon icon={faArrowTrendUp}/>
-Insights
+        <p className={styles.badge}>
+          Ready To Start?
+        </p>
 
-</span>
+        <h2>
+          Let's Build Something Exceptional Together
+        </h2>
 
-</div>
-<Link
-href="/portfolio/erp-management-system"
-className={styles.learnMore}
->
+        <p>
+          Whether you need a modern website, custom software,
+          mobile application, AI automation, cybersecurity,
+          ERP system or complete digital transformation,
+          Inter-Link Tech is ready to help your business grow.
+        </p>
 
-View Details →
+        <div className={styles.buttons}>
 
-</Link>
+          <Link
+            href="/contact"
+            className={styles.primary}
+          >
+            Start Your Project
+          </Link>
 
-</div>
+          <Link
+            href="/services"
+            className={styles.secondary}
+          >
+            Explore Our Services
+          </Link>
 
+        </div>
 
-{/* AI FRAUD DETECTION */}
+      </section>
 
-<div className={styles.card}>
-<div className={styles.projectIcon}>
-<FontAwesomeIcon icon={faRobot}/>
-
-</div>
-
-<span className={styles.projectCategory}>
-
-AI & Cyber Security
-
-</span>
-
-<h3>
-
-Fraud Detection System
-
-</h3>
-
-<p>
-
-Artificial intelligence powered fraud
-detection and cybersecurity monitoring
-for organizations.
-
-</p>
-
-<div className={styles.metrics}>
-
-
-<span>
-
-<FontAwesomeIcon icon={faArrowTrendUp}/>
-Security
-</span>
-<span>
-
-<FontAwesomeIcon icon={faArrowTrendUp}/>
-Risk Reduction
-
-</span>
-<span>
-
-<FontAwesomeIcon icon={faArrowTrendUp}/>
-Monitoring
-
-</span>
-</div>
-
-<Link
-href="/portfolio/fraud-detection-system"
-className={styles.learnMore}
->
-
-View Details →
-</Link>
-
-</div>
-
-</div>
-<div className={styles.portfolioButton}>
-<Link
-href="/portfolio"
-className={styles.primary}
->
-View Full Portfolio
-</Link>
-
-</div>
-</section>
-{/* ================= FINAL CTA ================= */}
-
-<section className={styles.cta}>
-
-<p className={styles.badge}>
-Ready To Start?
-</p>
-
-
-<h2>
-Let's Build Something Exceptional Together
-</h2>
-
-
-<p>
-Whether you need a modern website,
-custom software, mobile application,
-AI automation or enterprise solution,
-Inter-Link Tech is ready to help your
-business grow.
-</p>
-
-
-
-<div className={styles.buttons}>
-
-
-<Link
-href="/contact"
-className={styles.primary}
->
-
-Start Your Project
-
-</Link>
-
-
-
-<Link
-href="/services"
-className={styles.secondary}
->
-
-Explore Our Services
-
-</Link>
-
-
-</div>
-
-
-</section>
-
-
-</main>
-
-);
-
+    </main>
+  );
 }

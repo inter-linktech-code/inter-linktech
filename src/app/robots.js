@@ -1,24 +1,11 @@
-export default function robots(){
-
-
+export default function robots() {
 return {
-
-
-rules:[
-
+rules: [
 {
-userAgent:"*",
-allow:"/",
-}
-
+userAgent: "*",
+allow: "/",
+},
 ],
-
-
-sitemap:
-"https://inter-linktech.com/sitemap.xml"
-
-
+sitemap: "https://inter-linktech.com/sitemap.xml",
 };
-
-
 }
